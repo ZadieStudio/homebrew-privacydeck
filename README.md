@@ -1,7 +1,7 @@
 # PrivacyDeck
 
 ```bash
-brew tap paulzadie/privacydeck
+brew tap zadiestudio/privacydeck
 brew install --cask privacydeck
 ```
 
