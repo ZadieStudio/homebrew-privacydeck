@@ -1,0 +1,9 @@
+# PrivacyDeck
+
+```bash
+brew tap paulzadie/privacydeck
+brew install --cask privacydeck
+```
+
+PrivacyDeck is a free native macOS app for the privacy.sexy scripts.
+Source and releases: https://github.com/paulzadie/PrivacyDeck
